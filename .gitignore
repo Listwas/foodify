@@ -17,3 +17,18 @@ foodify-dist.zip
 # tools/migrate_state.py. Never belongs in the repo.
 foodify-backup*.json
 *.db
+
+# Wrangler state and local worker secrets
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+!.dev.vars.*.example
+.env.*
+!.env.example
+!.env.*.example
+
+# Local AI tool workspace settings
+.claude/
+.codex/
+.cursor/
